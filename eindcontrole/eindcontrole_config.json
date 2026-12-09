@@ -1,0 +1,17 @@
+{
+  "approved_versions": [
+    "Release 'v2.0.1'"
+  ],
+  "test_wifi_ssid": "Oradio",
+  "log_lines": {
+    "system_allowed": [
+      "reserved mem: Skipping dt linux,cma-default",
+      "fchmod() of /sys/kernel/debug failed",
+      "90-alsa-restore.rules",
+      "nl80211: kernel reports: Registration to specific type not supported",
+      "bgscan simple: Failed to enable signal strength monitoring",
+      "brcmf_vif_set_mgmt_ie: vndr ie set error : -52",
+      "brcmf_p2p_send_action_frame: Unknown Frame"
+    ]
+  }
+}
